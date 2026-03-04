@@ -15,7 +15,7 @@ export default function HomeScreen() {
         }),
         Animated.timing(scaleAnim, {
           toValue: 1,
-          duration: 800,
+          duration: 700,
           useNativeDriver: true,
         }),
       ])
@@ -40,7 +40,7 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Animated.View style={[styles.card, { transform: [{ scale: scaleAnim }] }]}>
-        <MaterialCommunityIcons name="heart-pulse" size={70} color="#fff" />
+        <MaterialCommunityIcons name="heart-pulse" size={70} color="#de3b3b" />
 
         <Text style={styles.title}>Calculadora IMC</Text>
         <Text style={styles.subtitle}>Vamos cuidar da sua saúde 💙</Text>
